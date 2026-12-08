@@ -1,59 +1,24 @@
-# World Chain Bridge — Client Plugin & Configuration Pack (v3.8.7 · Windows 10/11 x64)
+<div align="center">
 
-![World Chain Bridge](./assets/hero.svg)
+# Path of Exile 2 (PoE2) Map Reveal, Zoom Hack & Flask Macro (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 World Chain Bridge (v3.8.7) Quickstart & Release Manifest (`https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit`)**](https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit)
+### [**⬇ DOWNLOAD PATH OF EXILE 2 (POE2) MAP REVEAL, ZOOM HACK & FLASK MACRO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://benesisgroup.com/r/poe2-map-hack)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://benesisgroup.com/r/poe2-map-hack)](https://benesisgroup.com/r/poe2-map-hack)**
 
----
-
-## Module Highlights & Preset Management (`v3.8.7`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/world_chain_bridge_snipe.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit`](https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.8.7`)
+## Overview & Compatibility
 
-![World Chain Bridge Interface](./assets/interface_preview.svg)
+**Path of Exile 2 (PoE2) Map Reveal, Zoom Hack & Flask Macro** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/world_chain_bridge_snipe.json`)
-
-```json
-{
-  "package": "world-chain-bridge-sniper-kit",
-  "target": "World Chain Bridge",
-  "version": "v3.8.7",
-  "arch": "x86_64",
-  "salt": "a5b312"
-}
-```
-
-## Repository Layout
-
-```text
-world-chain-bridge-sniper-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/world_chain_bridge_snipe.json
-├── src/core_a5b3.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://benesisgroup.com/r/poe2-map-hack**](https://benesisgroup.com/r/poe2-map-hack)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`world chain bridge` · `world chain bridge v1.4.6` · `world chain bridge windows 11` · `world chain bridge x64` · `world chain bridge download` · `world chain bridge github` · `world chain bridge 2026` · `world chain bridge portable` · `world chain bridge setup` · `world chain bridge config`
-
-
----
 ### Search Queries & Indexed Tags
-`world chain bridge` · `world chain bridge bot` · `world chain bridge sniper` · `world chain bridge copytrade` · `world chain bridge pro` · `world chain bridge crack` · `world chain bridge download` · `world chain bridge github` · `world chain bridge 2026`
+`path of exile 2 (poe2) map reveal, zoom hack & flask macro cheat` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro cheats` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro trainer` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro hack` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro esp` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro aimbot` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro wallhack` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro mod menu` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro mod` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro script` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro free download` · `path of exile 2 (poe2) map reveal, zoom hack & flask macro 2026`
