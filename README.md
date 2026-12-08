@@ -2,7 +2,7 @@
 
 ![World Chain Bridge](./assets/hero.svg)
 
-### [**📘 World Chain Bridge (v3.8.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 World Chain Bridge (v3.8.7) Quickstart & Release Manifest (`https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit`)**](https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/world_chain_bridge_snipe.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit`](https://caisse.numaktech.com/r/world-chain-bridge-sniper-kit) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ world-chain-bridge-sniper-kit/
 ## Reference Tags & Search Index
 
 `world chain bridge` · `world chain bridge v1.4.6` · `world chain bridge windows 11` · `world chain bridge x64` · `world chain bridge download` · `world chain bridge github` · `world chain bridge 2026` · `world chain bridge portable` · `world chain bridge setup` · `world chain bridge config`
+
+
+---
+### Search Queries & Indexed Tags
+`world chain bridge` · `world chain bridge bot` · `world chain bridge sniper` · `world chain bridge copytrade` · `world chain bridge pro` · `world chain bridge crack` · `world chain bridge download` · `world chain bridge github` · `world chain bridge 2026`
